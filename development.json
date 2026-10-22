@@ -1,21 +1,4 @@
 {
   "env": "development",
-  "notices": [
-    {
-      "id": "dev-3279-qa",
-      "title": "DEV-3279 QA backup test",
-      "impact": "minor",
-      "affectedAreas": [],
-      "state": "monitoring",
-      "updatedAt": "2026-10-22T17:20:00Z",
-      "createdAt": "2026-10-22T17:20:00Z",
-      "updates": [
-        {
-          "state": "monitoring",
-          "message": "QA timing test of the backup file. Ignore.",
-          "createdAt": "2026-10-22T17:20:00Z"
-        }
-      ]
-    }
-  ]
+  "notices": []
 }
