@@ -20,7 +20,7 @@ works, this file is ignored, so an old notice left here does no harm.
 1. Open the file for the environment (for real users: `production.json`).
 2. Click the pencil (Edit) in GitHub.
 3. Put one notice in the `notices` list, like the example below.
-4. Click **Commit changes**. Users see it within about 2 minutes.
+4. Click **Commit changes**. Users see it within about 10 minutes (GitHub Pages caches files for up to 10 minutes).
 5. To post an update, add a new item at the **top** of `updates` and change
    `state` and `updatedAt` to match it.
 6. When it is over, set `state` to `resolved` — or empty the list: `"notices": []`.
