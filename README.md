@@ -1,9 +1,9 @@
-# TMS360 status notice — backup file
+# Chassiq status notice — backup file
 
-The TMS360 web app shows an outage banner at the top of every signed-in page.
+The Chassiq web app shows an outage banner at the top of every signed-in page.
 Normally platform staff post it in the **Dev Console → Incident notices**.
 
-**When TMS360 itself is down** (API or Dev Console not reachable), the web app
+**When Chassiq itself is down** (API or Dev Console not reachable), the web app
 reads this repository instead, from GitHub Pages:
 
 | Environment | File | Served at |
@@ -15,7 +15,7 @@ reads this repository instead, from GitHub Pages:
 The app reads a file **only when its own API cannot be reached**. When the API
 works, this file is ignored, so an old notice left here does no harm.
 
-## How to post a notice when TMS360 is down
+## How to post a notice when Chassiq is down
 
 1. Open the file for the environment (for real users: `production.json`).
 2. Click the pencil (Edit) in GitHub.
